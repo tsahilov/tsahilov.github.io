@@ -1,0 +1,608 @@
+/* Home intro */
+
+.home-signature {
+    width: 15rem;
+    height: auto;
+}
+
+.home-intro__about {
+    width: 70%;
+    font-size: var(--font-size-main);
+
+    p {
+        margin: 0 0 var(--paragraph-gap);
+    }
+
+    .home-intro__link {
+        margin-top: .9rem;
+    }
+
+    a {
+        font-weight: 400;
+    }
+}
+
+.home-divider {
+    margin: 1.2rem 0 3rem;
+    border: 0;
+    border-top: 1px solid var(--ids__border);
+}
+
+.projects-title em {
+    font-weight: 250;
+}
+
+.projects-title {
+    margin: 0;
+    font-size: min(1.8rem, var(--font-size-h1));
+    font-weight: 500;
+    letter-spacing: -.03em;
+}
+
+@media (max-width: 767px) {
+    .home-divider {
+        margin-bottom: 1.3rem;
+    }
+}
+
+/* Filters */
+
+.portfolio-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    font-weight: 500;
+    width: 75%;
+
+    font-size: var(--font-size-h2);
+}
+
+.portfolio-filter__title {
+    margin-right: .4rem;
+    margin-bottom: .6rem;
+}
+
+.portfolio-filter__scroll {
+    display: contents;
+}
+
+.portfolio-filter__item {
+    display: inline-flex;
+    align-items: baseline;
+}
+
+.portfolio-filter__item:not(:last-child)::after {
+    content: ",";
+
+    margin-left: .05em;
+    margin-right: .28em;
+
+    color: var(--ids__text-caption);
+}
+
+.portfolio-filter__button {
+    margin: 0;
+    padding: .08em .42em .12em;
+
+    border: .3px solid transparent;
+    border-radius: .3rem;
+
+    background: var(--ids__surface);
+    color: var(--ids__text-caption);
+
+    font: inherit;
+
+    cursor: pointer;
+
+    transition:
+        color var(--link-transition),
+        background-color var(--link-transition),
+        border-color var(--link-transition);
+}
+
+.portfolio-filter__button:hover,
+.portfolio-filter__button:focus-visible,
+.portfolio-filter__button[aria-pressed="true"] {
+    color: var(--ids__text);
+    background: var(--ids__background);
+    border-color: var(--ids__text);
+
+    transition-duration: 0s;
+}
+
+/* Projects */
+
+.projects-gallery {
+    display: grid;
+    grid-template-columns: repeat(18, 1fr);
+    grid-auto-flow: dense;
+
+    gap: 2.8rem 1.2rem;
+
+    width: 100%;
+
+    align-items: start;
+
+    @media (max-width: 767px) {
+
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-auto-flow: row;
+
+        gap: 2.6rem .75rem;
+    }
+}
+
+.project-card {
+    min-width: 0;
+}
+
+.project-card.is-hidden {
+    display: none;
+}
+
+/* Project sizes */
+
+.project-card--tuesday {
+    grid-column: span 6;
+
+    @media (min-width: 768px) {
+        display: grid;
+        align-self: stretch;
+        /* Четверть свободной высоты над обложкой, три четверти под ней. */
+        grid-template-rows: 1fr auto 3fr;
+
+        .tuesday-cover {
+            grid-row: 2;
+        }
+    }
+}
+
+.tuesday-cover {
+    --ids__surface: #e1fff1;
+    --ids__accent: #ff5454;
+    --ids__radius: 1.2em;
+
+    display: block;
+    position: relative;
+    padding: 1.2em;
+    background: var(--ids__surface);
+    border-radius: var(--ids__radius);
+    font-size: var(--font-size-main);
+    text-decoration: none;
+    transition: border-radius var(--link-transition);
+
+    p {
+        margin: 0;
+    }
+
+    p + p {
+        margin-top: var(--paragraph-gap);
+    }
+
+    &:is(:hover, :focus-visible) {
+        color: var(--ids__text);
+        border-radius: calc(var(--ids__radius) * 2);
+
+        .tuesday-cover__title {
+            color: var(--ids__hover);
+            transition-duration: var(--ids__duration-instant);
+        }
+    }
+}
+
+.tuesday-cover__title {
+    margin: 0 0 calc(2 * var(--paragraph-gap));
+    font-size: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    transition: color var(--link-transition);
+}
+
+.tuesday-cover__badge {
+    position: absolute;
+    top: 0;
+    right: var(--ids__spacer-m);
+    transform: translateY(-50%);
+    padding: .05em .4em;
+    background: var(--ids__accent);
+    color: var(--ids__background);
+    border-radius: var(--ids__radius-s);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tuesday-cover,
+    .tuesday-cover__title {
+        transition: none;
+    }
+}
+
+.project-card--domrf {
+    grid-column: span 6;
+}
+
+.project-card--yandex {
+    grid-column: span 5;
+}
+
+.project-card--calculator {
+    grid-column: span 4;
+}
+
+.project-card--ads {
+    grid-column: span 6;
+}
+
+.project-card--navtable {
+    grid-column: span 3;
+}
+
+/* stroke two */
+
+.project-card--rouk {
+    grid-column: span 6;
+}
+
+.project-card--deadline {
+    grid-column: span 6;
+}
+
+.project-card--guide {
+    grid-column: span 18;
+}
+
+/* on table */
+
+.project-card--delovoz {
+    grid-column: span 6;
+}
+
+.project-card--concept {
+    grid-column: span 4;
+}
+
+/* Пока у игры нет обложки */
+
+.deadline-preview {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--ids__text);
+    border-radius: .8rem;
+}
+
+.solo-image {
+    border-radius: .5rem;
+}
+
+/* Media */
+
+.project-card__media {
+    display: block;
+
+    color: inherit;
+    text-decoration: none;
+}
+
+.project-card__image {
+    width: 100%;
+    height: auto;
+
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.project-card__placeholder {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--pill-hover);
+}
+
+/* Caption */
+
+.project-card__title {
+    margin: .3rem 0 0;
+
+    font-size: var(--font-size-card-title);
+    font-weight: 600;
+
+    transition: color var(--link-transition);
+}
+
+.project-card--linked:hover .project-card__title {
+    color: var(--ids__hover);
+
+    transition-duration: 0s;
+}
+
+.project-card__name {
+    font-weight: 600;
+}
+
+.project-card__separator {
+    font-weight: 300;
+    color: var(--ids__border);
+    margin: 0;
+}
+
+.project-card__description {
+    color: var(--ids__border);
+    font-weight: 400;
+}
+
+/* Inline gallery */
+
+.inline-gallery {
+    position: relative;
+
+    display: grid;
+
+    touch-action: pan-y;
+}
+
+.inline-gallery>img {
+    grid-area: 1 / 1;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2048 / 1235;
+
+    object-fit: cover;
+
+    visibility: hidden;
+}
+
+.inline-gallery>img:first-child {
+    visibility: visible;
+}
+
+.longread-inline-gallery>img {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+/* Concept inline gallery */
+
+.concept-inline-gallery>img {
+    /* aspect-ratio: 1392 / 456; */
+    object-fit: contain;
+}
+
+/* Announcement guide inline gallery */
+
+.guide-inline-gallery>img {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+/* Calculator inline gallery */
+
+.calculator-inline-gallery>img {
+    aspect-ratio: 2400 / 1262;
+    object-fit: contain;
+}
+
+/* Обложка Яндекса — показывать изображения целиком */
+.project-card--yandex .project-card__media {
+    background-color: var(--ids__background);
+}
+
+.project-card--yandex .project-card__image {
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Выравнивание подписи на обложке Яндекса */
+.project-card--yandex .project-card__title {
+    box-sizing: border-box;
+    padding-left: 15%;
+}
+
+/* Пропорции инлайн-галереи Яндекса */
+.project-card--yandex .inline-gallery>img {
+    aspect-ratio: 542 / 245;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    /* Intro */
+
+    .home-intro__about {
+        width: 100%;
+    }
+
+    /* Filters */
+
+    .portfolio-filter {
+        display: block;
+
+        width: 100%;
+    }
+
+    .portfolio-filter__title {
+        display: block;
+
+        margin: 0 0 .6rem;
+    }
+
+    .portfolio-filter__scroll {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: baseline;
+
+        width: calc(100% + 1.5vw);
+
+        margin-right: -1.5vw;
+        padding-right: 1.5vw;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        white-space: nowrap;
+
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .portfolio-filter__scroll::-webkit-scrollbar {
+        display: none;
+    }
+
+    .portfolio-filter__item {
+        flex: 0 0 auto;
+    }
+
+    /* Projects */
+
+    .project-card {
+        grid-column: span 6;
+    }
+
+    .project-card.mobile-span-1 {
+        grid-column: span 1;
+    }
+
+    .project-card.mobile-span-2 {
+        grid-column: span 2;
+    }
+
+    .project-card.mobile-span-3 {
+        grid-column: span 3;
+    }
+
+    .project-card.mobile-span-4 {
+        grid-column: span 4;
+    }
+
+    .project-card.mobile-span-5 {
+        grid-column: span 5;
+    }
+
+    .project-card.mobile-span-6 {
+        grid-column: span 6;
+    }
+}
+
+/* Showcase */
+
+.projects-showcase {
+    --table-width: 45%;
+    --side-width: 45%;
+    --first-card-width: 95%;
+    --second-card-width: 80%;
+    --showcase-gap: 1.6rem;
+
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--showcase-gap);
+}
+
+/* Карточки справа */
+
+.projects-showcase>.more-projects {
+    flex: 0 0 var(--table-width);
+}
+
+.projects-showcase__side {
+    flex: 0 0 var(--side-width);
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .1rem;
+}
+
+.projects-showcase__side>.project-card--delovoz {
+    width: var(--first-card-width);
+}
+
+.projects-showcase__side>.project-card--concept {
+    width: var(--second-card-width);
+}
+
+/* Таблица */
+
+.more-projects {
+    min-width: 0;
+    padding: 1.1rem 1rem 4.9rem 1.3rem;
+    border-radius: .6rem;
+
+    background: linear-gradient(180deg,
+            #55f568 0%,
+            #67a6a5 50%,
+            #793bd2 100%);
+
+    color: white;
+    font-size: var(--font-size-description);
+}
+
+.more-projects__title {
+    margin: 0 0 .9rem;
+    font-size: inherit;
+    font-weight: 600;
+}
+
+.more-projects__table,
+.more-projects__table tbody {
+    display: block;
+    width: 100%;
+}
+
+.more-projects__table {
+    font-size: inherit;
+    border-spacing: 2px;
+}
+
+.more-projects__table tr {
+    display: flex;
+    flex-direction: column-reverse;
+
+    padding: .4rem 0 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, .25);
+}
+
+.more-projects__table td {
+    border: 0;
+    display: block;
+    padding: 0;
+}
+
+.more-projects__year {
+    /* margin-bottom: .3rem; */
+    text-align: left;
+    white-space: nowrap;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.more-projects__table tr:last-child {
+    padding-bottom: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+    .projects-showcase {
+        flex-direction: column;
+        gap: 2.6rem;
+    }
+
+    .projects-showcase>.more-projects,
+    .projects-showcase__side,
+    .projects-showcase__side>.project-card {
+        width: 100%;
+        flex: none;
+    }
+
+    .more-projects {
+        padding: 1rem .8rem 3rem;
+    }
+}

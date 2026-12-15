@@ -1,0 +1,19 @@
+---
+layout: false
+permalink: /bundle.css
+eleventyExcludeFromCollections: true
+---
+{% set fontsPath = "/fonts/" | url %}
+@layer ids {
+{% include "src/styles/ids/reset.css" %}
+{% set settings %}{% include "src/styles/ids/settings.css" %}{% endset %}
+{{ settings | replace("../../fonts/", fontsPath) | safe }}
+{% include "src/styles/ids/tokens/palette.css" %}
+{% include "src/styles/ids/tokens/colors.css" %}
+{% include "src/styles/ids/tokens/scales.css" %}
+{% include "src/styles/ids/page-composition/layout.css" %}
+{% include "src/styles/ids/components/ids.css" %}
+}
+
+{% include "src/styles/theme.css" %}
+{% include "src/styles/topbar.css" %}

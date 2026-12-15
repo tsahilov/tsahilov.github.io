@@ -1,0 +1,142 @@
+/* Светлая тема портфолио. Ядро IDS подключено в отдельном слое. */
+:root {
+    color-scheme: light;
+    --ids__text: rgb(47, 47, 47);
+    --ids__text-caption: rgb(168, 168, 168);
+    --ids__link: rgb(15, 95, 255);
+    --ids__hover: rgb(255, 71, 0);
+    --ids__accent: rgb(255, 83, 17);
+    --ids__border: rgb(218, 218, 218);
+    --ids__background: white;
+    --ids__surface: rgb(248, 248, 248);
+    --ids__error: rgb(246, 58, 58);
+    --ids__success: rgb(49, 168, 13);
+    --text-case: rgb(69, 69, 69);
+    --text-aside: rgb(90, 90, 90);
+    --pill-hover: rgb(235, 235, 235);
+
+    --page-transition-duration: 160ms;
+    --ids__duration-base: .6s;
+    --ids__easing-base: cubic-bezier(.4, 0, .2, 1);
+    --link-transition: var(--ids__duration-base) var(--ids__easing-base);
+
+    --ids__density: 1.3;
+    --mobile-font-size-min: 12;
+    --mobile-font-size-max: 28;
+    --desktop-font-size-min: 11;
+    --desktop-font-size-max: 21;
+
+    --font-size-top: 1rem;
+    --font-size-label: .75rem;
+    --font-size-h1: 2rem;
+    --font-size-h2: 1rem;
+    --font-size-main: var(--font-size-top);
+    --font-size-card-title: 1rem;
+    --font-size-case: 1.1rem;
+    --font-size-description: .8rem;
+
+    --ids__spacer-xs: .5rem;
+    --ids__spacer-s: 1rem;
+    --ids__spacer-m: 2rem;
+    --ids__spacer-l: 4rem;
+    --ids__spacer-xl: 8rem;
+    --paragraph-gap: .6rem;
+
+    @media (max-width: 767px) {
+        --font-size-main: 1.2rem;
+        --font-size-top: var(--font-size-main);
+        --font-size-label: .9rem;
+        --font-size-h1: 2.2rem;
+        --font-size-h2: 1.2rem;
+        --font-size-card-title: var(--font-size-main);
+        --font-size-case: var(--font-size-main);
+        --font-size-description: var(--font-size-main);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
+
+    ::view-transition-group(root),
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation-duration: var(--page-transition-duration);
+        animation-timing-function: ease-out;
+    }
+}
+
+body {
+    font-size: var(--font-size-main);
+    letter-spacing: normal;
+    -webkit-font-smoothing: auto;
+}
+
+img {
+    width: auto;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+}
+
+.ids__wrapper {
+    width: 97%;
+    margin: 0 auto;
+    padding: 0;
+
+    @media (max-width: 768px) {
+        width: 93%;
+    }
+}
+
+a {
+    color: inherit;
+    text-decoration-skip-ink: auto;
+    text-decoration-color: color-mix(in srgb, var(--ids__text) 15%, transparent);
+    transition: color var(--link-transition), text-decoration-color var(--link-transition);
+    will-change: auto;
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--ids__hover);
+    text-decoration-color: color-mix(in srgb, var(--ids__hover) 15%, transparent);
+    transition-duration: var(--ids__duration-instant);
+}
+
+h1 {
+    letter-spacing: normal;
+}
+
+h2,
+h3 {
+    line-height: inherit;
+}
+
+@media (min-width: 768px) {
+    .mobile-only {
+        display: none;
+    }
+}
+
+.site-footer {
+    width: 70%;
+    font-size: var(--font-size-main);
+
+    p {
+        margin: 0 0 var(--paragraph-gap);
+    }
+
+    @media (max-width: 767px) {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .desctop-only {
+        display: none !important;
+    }
+}
