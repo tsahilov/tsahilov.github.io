@@ -75,7 +75,7 @@
     .site-footer {
         --footer-radius: 1.2rem;
         grid-template-columns: 1fr 35%;
-        column-gap: 0;
+        column-gap: var(--concept-gap);
     }
 
     .site-footer__copy {

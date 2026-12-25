@@ -22,6 +22,7 @@
     --link-transition: var(--ids__duration-base) var(--ids__easing-base);
 
     --ids__density: 1.35;
+    --concept-gap: calc(var(--ids__gap-l) / 2);
     --mobile-font-size-min: 12;
     --mobile-font-size-max: 28;
     --desktop-font-size-min: 11;

@@ -32,7 +32,6 @@
 
 .home-concepts {
     --ids__radius: 1rem;
-    --concept-gap: calc(var(--ids__gap-l) / 2);
     column-count: 3;
     column-gap: var(--concept-gap);
 }
