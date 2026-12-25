@@ -29,6 +29,9 @@
 {% if script %}
     <script src="/script.js" defer></script>
 {% endif %}
+{% if heading %}
+    <script src="/heading.js" defer></script>
+{% endif %}
 
 {% include "metrika.html" %}
 </head>
@@ -42,11 +45,12 @@
 
     <div class="ids__wrapper">
 {% include "header.html" %}
+{% if not home %}
         <div class="ids__space L mobile-only"></div>
+{% endif %}
 {{ content | safe }}
-        <div class="ids__space {{ 'M' if home else 'L' }}"></div>
-{% include "footer.html" %}
-        <div class="ids__space M"></div>
+        <div class="ids__space XL"></div>
+        {% include "footer.html" %}
     </div>
 </body>
 </html>

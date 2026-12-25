@@ -1,4 +1,5 @@
 module.exports = function (config) {
+  config.addGlobalData("siteUpdated", require("./site-updated.js"));
   config.addWatchTarget("src/styles");
   config.amendLibrary("njk", (environment) => {
     config.on("eleventy.before", () => environment.invalidateCache());

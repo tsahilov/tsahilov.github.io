@@ -1,18 +1,20 @@
 ---
 layout: "layout.html"
 title: "Концепты, учебные проекты и артовые штуки"
+heading: "Это концепты, учебные проекты, и&nbsp;просто артовые штуки"
+headingNote: "Штуки делаются с 2024 года"
 description: "Концепты, личные проекты и артовые штуки Алана Цахилова с 2024 года."
 canonical: "https://alantsahilov.ru/projects/concept/"
 socialTitle: "Концепты, личные проекты и артовые штуки — Алан Цахилов"
 bodyClass: "ids content-page concept-page"
 preloadFont: true
 ---
+{% from "concept.html" import concept with context %}
 <main class="concept-page">
     <div class="ids__space XL"></div>
 
     <section class="content-wrapper S">
-        <p class="content-label">Штуки делаются с 2024 года</p>
-        <h1 class="content-title">Это концепты, учебные проекты, и&nbsp;просто артовые штуки</h1>
+        {% include "heading.html" %}
         <div class="content-copy">
             <p>Которые я не решился выкинуть, и решил спрятать тут. Всё это зачем-то и когда-то сделано мной, но
                 отдельной странички не удосужилось.</p>
@@ -29,88 +31,63 @@ preloadFont: true
 
     <section class="content-wrapper S" aria-label="Дизайн меню Pesto и Testo">
         <div class="concept-gallery concept-gallery--menu">
-            <img src="/images/concept/menu-1.webp" alt="Дизайн меню Pesto и Testo, основные разделы" width="950"
-                height="672" decoding="async" loading="lazy">
-            <img src="/images/concept/menu-2.webp" alt="Дизайн меню Pesto и Testo, коктейли" width="649"
-                height="672" decoding="async" loading="lazy">
+            {{ concept("menu-1", "") }}
+            {{ concept("menu-2", "") }}
         </div>
     </section>
 
     <div class="ids__space L"></div>
     <section class="content-wrapper S" aria-label="Логотип Pesto и Testo">
-        <img class="content-image concept-menu-logo" src="/images/concept/menu-logo.webp"
-            alt="Логотип Pesto и Testo" width="1628" height="535" decoding="async" loading="lazy">
+        {{ concept("menu-logo", "content-image concept-menu-logo") }}
     </section>
 
     <div class="ids__space L"></div>
     <section class="content-wrapper S" aria-label="Концепты логотипа и дизайна">
         <div class="concept-gallery concept-gallery--three concept-gallery--ascending">
-            <img src="/images/concept/filter-11.webp" alt="Концепт логотипа Filter 11" width="387" height="387"
-                decoding="async" loading="lazy">
-            <img src="/images/concept/dieter-rams.webp" alt="Постер о принципах дизайна Дитера Рамса"
-                width="484" height="748" decoding="async" loading="lazy">
-            <img src="/images/concept/poison-drop.webp" alt="Концепт визуальной системы Poison Drop" width="682"
-                height="1213" decoding="async" loading="lazy">
+            {{ concept("filter-11", "") }}
+            {{ concept("dieter-rams", "") }}
+            {{ concept("poison-drop", "") }}
         </div>
     </section>
 
     <div class="ids__space L"></div>
     <section class="content-wrapper S" aria-label="Коллаборации HS82">
-        <video class="concept-video" src="/videos/concept/hs-82-collab.mp4"
-            poster="/images/concept/hs-82-collab-poster.webp" width="1434" height="884" autoplay muted loop
-            playsinline preload="metadata" aria-label="Коллаборации HS82, анимированная графика"></video>
+        {{ concept("hs-82-collab", "concept-video") }}
     </section>
 
     <div class="ids__space L"></div>
     <section class="content-wrapper M" aria-label="Чат-боты и симуляторы Прагматики">
         <div class="concept-gallery concept-gallery--three concept-gallery--pragmatica">
-            <video class="concept-video" src="/videos/concept/pragmatica-salary.mp4"
-                poster="/images/concept/pragmatica-salary-poster.webp" width="1080" height="1080" autoplay muted
-                loop playsinline preload="metadata" aria-label="Прагматика: зарплата-вычислятор"></video>
-            <video class="concept-video" src="/videos/concept/pragmatica-grade.mp4"
-                poster="/images/concept/pragmatica-grade-poster.webp" width="1080" height="1080" autoplay muted
-                loop playsinline preload="metadata" aria-label="Прагматика: грейд-детектор"></video>
-            <video class="concept-video" src="/videos/concept/pragmatica-matrix.mp4"
-                poster="/images/concept/pragmatica-matrix-poster.webp" width="1080" height="1080" autoplay muted
-                loop playsinline preload="metadata"
-                aria-label="Прагматика: симулятор продуктового дизайнера"></video>
+            {{ concept("pragmatica-salary", "concept-video") }}
+            {{ concept("pragmatica-grade", "concept-video") }}
+            {{ concept("pragmatica-matrix", "concept-video") }}
         </div>
     </section>
 
     <div class="ids__space L"></div>
     <section class="content-wrapper S" aria-label="Рекламные концепты ВкусВилла">
         <div class="concept-gallery concept-gallery--three">
-            <img src="/images/concept/vkusvill-1.webp" alt="Концепт рекламы ВкусВилла с супом" width="510"
-                height="850" decoding="async" loading="lazy">
-            <img src="/images/concept/vkusvill-2.webp" alt="Концепт рекламы ВкусВилла с овощами" width="510"
-                height="850" decoding="async" loading="lazy">
-            <img src="/images/concept/vkusvill-3.webp" alt="Концепт рекламы ВкусВилла с пирогом" width="510"
-                height="850" decoding="async" loading="lazy">
+            {{ concept("vkusvill-1", "") }}
+            {{ concept("vkusvill-2", "") }}
+            {{ concept("vkusvill-3", "") }}
         </div>
     </section>
 
     <div class="ids__space L"></div>
 
     <section class="content-wrapper S" aria-label="Баннер ВкусВилла">
-        <img src="/images/concept/vkusvill-full.webp" alt="Рекламный баннер ВкусВилла" class="content-image"
-            loading="lazy">
+        {{ concept("vkusvill-full", "content-image") }}
     </section>
 
     <div class="ids__space L"></div>
     <section class="content-wrapper M" aria-label="Анимации букв">
         <div class="concept-gallery concept-gallery--three">
 
-            <video class="concept-video" src="/videos/concept/bukva-e.mp4"
-                poster="/images/concept/bukva-e-poster.webp" autoplay muted loop playsinline preload="metadata">
-            </video>
+            {{ concept("bukva-e", "concept-video") }}
 
-            <video class="concept-video" src="/videos/concept/bukva-d.mp4"
-                poster="/images/concept/bukva-d-poster.webp" autoplay muted loop playsinline preload="metadata">
-            </video>
+            {{ concept("bukva-d", "concept-video") }}
 
-            <video class="concept-video" src="/videos/concept/bukva-b.mp4"
-                poster="/images/concept/bukva-b-poster.webp" autoplay muted loop playsinline preload="metadata">
-            </video>
+            {{ concept("bukva-b", "concept-video") }}
 
         </div>
     </section>

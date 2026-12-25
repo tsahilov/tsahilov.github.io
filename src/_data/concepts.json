@@ -1,0 +1,115 @@
+{
+  "vkusvill-full": {
+    "src": "/images/concept/vkusvill-full.webp",
+    "width": 1848,
+    "height": 1052,
+    "alt": "Рекламный баннер ВкусВилла"
+  },
+  "menu-1": {
+    "src": "/images/concept/menu-1.webp",
+    "width": 950,
+    "height": 672,
+    "alt": "Дизайн меню Pesto и Testo, основные разделы"
+  },
+  "menu-2": {
+    "src": "/images/concept/menu-2.webp",
+    "width": 649,
+    "height": 672,
+    "alt": "Дизайн меню Pesto и Testo, коктейли"
+  },
+  "menu-logo": {
+    "bordered": true,
+    "src": "/images/concept/menu-logo.webp",
+    "width": 1628,
+    "height": 535,
+    "alt": "Логотип Pesto и Testo"
+  },
+  "hs-82-collab": {
+    "bordered": true,
+    "src": "/videos/concept/hs-82-collab.mp4",
+    "width": 1434,
+    "height": 884,
+    "alt": "Коллаборации HS82, анимированная графика",
+    "poster": "/images/concept/hs-82-collab-poster.webp"
+  },
+  "vkusvill-1": {
+    "src": "/images/concept/vkusvill-1.webp",
+    "width": 510,
+    "height": 850,
+    "alt": "Концепт рекламы ВкусВилла с супом"
+  },
+  "filter-11": {
+    "src": "/images/concept/filter-11.webp",
+    "width": 387,
+    "height": 387,
+    "alt": "Концепт логотипа Filter 11"
+  },
+  "pragmatica-salary": {
+    "src": "/videos/concept/pragmatica-salary.mp4",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Прагматика: зарплата-вычислятор",
+    "poster": "/images/concept/pragmatica-salary-poster.webp"
+  },
+  "pragmatica-grade": {
+    "src": "/videos/concept/pragmatica-grade.mp4",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Прагматика: грейд-детектор",
+    "poster": "/images/concept/pragmatica-grade-poster.webp"
+  },
+  "pragmatica-matrix": {
+    "src": "/videos/concept/pragmatica-matrix.mp4",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Прагматика: симулятор продуктового дизайнера",
+    "poster": "/images/concept/pragmatica-matrix-poster.webp"
+  },
+  "bukva-e": {
+    "src": "/videos/concept/bukva-e.mp4",
+    "width": 640,
+    "height": 640,
+    "alt": "Анимация буквы Е",
+    "poster": "/images/concept/bukva-e-poster.webp"
+  },
+  "bukva-d": {
+    "bordered": true,
+    "src": "/videos/concept/bukva-d.mp4",
+    "width": 640,
+    "height": 640,
+    "alt": "Анимация буквы Д",
+    "poster": "/images/concept/bukva-d-poster.webp"
+  },
+  "bukva-b": {
+    "src": "/videos/concept/bukva-b.mp4",
+    "width": 640,
+    "height": 640,
+    "alt": "Анимация буквы Б",
+    "poster": "/images/concept/bukva-b-poster.webp"
+  },
+  "dieter-rams": {
+    "src": "/images/concept/dieter-rams.webp",
+    "width": 484,
+    "height": 748,
+    "alt": "Постер о принципах дизайна Дитера Рамса"
+  },
+  "poison-drop": {
+    "src": "/images/concept/poison-drop.webp",
+    "width": 682,
+    "height": 1213,
+    "alt": "Концепт визуальной системы Poison Drop"
+  },
+  "vkusvill-2": {
+    "hideOnHome": true,
+    "src": "/images/concept/vkusvill-2.webp",
+    "width": 510,
+    "height": 850,
+    "alt": "Концепт рекламы ВкусВилла с овощами"
+  },
+  "vkusvill-3": {
+    "src": "/images/concept/vkusvill-3.webp",
+    "width": 510,
+    "height": 850,
+    "alt": "Концепт рекламы ВкусВилла с пирогом"
+  }
+}

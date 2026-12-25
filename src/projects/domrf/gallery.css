@@ -15,7 +15,16 @@
 }
 
 @media (max-width: 767px) {
-    .domrf-icon-gallery {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+    .domrf-post-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "planet   .         swatch-b"
+            ".        cards     crown"
+            "deposit  calendar  ."
+            "wrench   .         cursor"
+            "swatch-a megaphone keys"
+            "folder   phone     figure"
+            ".        clock     .";
     }
 }
+

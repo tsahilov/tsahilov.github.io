@@ -1,11 +1,12 @@
 <header class="home-topbar">
-    <a class="home-topbar__name" href="/">
-        <img class="home-topbar__avatar" src="/images/alan-2.jpg" alt="">
-        <span>Алан Цахилов — <span>дизайнер и редактор</span></span>
-    </a>
+    <div class="home-topbar__primary">
+        <a class="home-topbar__name" href="/"{% if home %} aria-current="page"{% endif %}>
+            <img class="home-topbar__avatar" src="/images/avatar.png" alt="">
+            Портфолио
+        </a>
+        <span aria-disabled="true">Резюме</span>
+    </div>
     <nav aria-label="Ссылки">
-        <a href="https://t.me/nedesigneralan" aria-label="Телеграм-канал"><span>Телеграм-канал</span><span>ТГК</span></a>
-        <span aria-disabled="true">Книжная полка</span>
-        <a href="https://t.me/pepenguin">Написать</a>
+        {% include "navigation-links.html" %}
     </nav>
 </header>

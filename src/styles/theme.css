@@ -1,18 +1,19 @@
 /* Светлая тема портфолио. Ядро IDS подключено в отдельном слое. */
 :root {
-    color-scheme: light;
+    color-scheme: light dark;
+    --portfolio-blue: rgb(10, 80, 232);
     --ids__text: rgb(47, 47, 47);
-    --ids__text-caption: rgb(168, 168, 168);
-    --ids__link: rgb(15, 95, 255);
-    --ids__hover: rgb(255, 71, 0);
-    --ids__accent: rgb(255, 83, 17);
+    --ids__text-caption: var(--ids__text);
+    --ids__link: var(--ids__text);
+    --ids__link-another: var(--ids__text);
+    --ids__code: var(--ids__text);
+    --ids__hover: rgb(38, 238, 28);
+    --ids__accent: var(--ids__text);
     --ids__border: rgb(218, 218, 218);
     --ids__background: white;
     --ids__surface: rgb(248, 248, 248);
     --ids__error: rgb(246, 58, 58);
     --ids__success: rgb(49, 168, 13);
-    --text-case: rgb(69, 69, 69);
-    --text-aside: rgb(90, 90, 90);
     --pill-hover: rgb(235, 235, 235);
 
     --page-transition-duration: 160ms;
@@ -20,20 +21,15 @@
     --ids__easing-base: cubic-bezier(.4, 0, .2, 1);
     --link-transition: var(--ids__duration-base) var(--ids__easing-base);
 
-    --ids__density: 1.3;
+    --ids__density: 1.35;
     --mobile-font-size-min: 12;
     --mobile-font-size-max: 28;
     --desktop-font-size-min: 11;
     --desktop-font-size-max: 21;
 
-    --font-size-top: 1rem;
-    --font-size-label: .75rem;
-    --font-size-h1: 2rem;
-    --font-size-h2: 1rem;
-    --font-size-main: var(--font-size-top);
-    --font-size-card-title: 1rem;
-    --font-size-case: 1.1rem;
-    --font-size-description: .8rem;
+    --font-size-h1: 1.9rem;
+    --font-size-main: 1rem;
+    --font-size-h2: 1.35rem;
 
     --ids__spacer-xs: .5rem;
     --ids__spacer-s: 1rem;
@@ -44,13 +40,7 @@
 
     @media (max-width: 767px) {
         --font-size-main: 1.2rem;
-        --font-size-top: var(--font-size-main);
-        --font-size-label: .9rem;
-        --font-size-h1: 2.2rem;
-        --font-size-h2: 1.2rem;
-        --font-size-card-title: var(--font-size-main);
-        --font-size-case: var(--font-size-main);
-        --font-size-description: var(--font-size-main);
+        --font-size-h1: 1.7rem;
     }
 }
 
@@ -76,6 +66,8 @@ body {
 img {
     width: auto;
     max-width: 100%;
+    /* Наведение и клики получает контейнер ссылки или галереи. */
+    pointer-events: none;
 }
 
 button {
@@ -122,17 +114,21 @@ h3 {
     }
 }
 
-.site-footer {
-    width: 70%;
+.page-heading__divider {
+    width: calc(var(--title-width, 100%) * 1.1);
+    max-width: 110%;
+    margin: 0;
+    border: 0;
+    border-top: var(--ids__border-width-s) solid color-mix(in srgb, var(--ids__text) 15%, transparent);
+}
+
+.page-heading__note,
+.content-caption,
+.guide-example__caption {
+    line-height: 1.25;
+    margin: .3rem 0 0;
+    color: color-mix(in srgb, var(--ids__text) 40%, transparent);
     font-size: var(--font-size-main);
-
-    p {
-        margin: 0 0 var(--paragraph-gap);
-    }
-
-    @media (max-width: 767px) {
-        width: 100%;
-    }
 }
 
 @media (max-width: 768px) {

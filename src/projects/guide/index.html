@@ -1,41 +1,33 @@
 ---
 layout: "layout.html"
 title: "Руководство по объявлениям"
+heading: 'Как писать объявления&nbsp;так, <br class="concept-desktop-break">чтобы&nbsp;все их поняли'
+headingNote: "Руководство, гайд, статья, просто полезная штука&nbsp;в&nbsp;интернете"
 description: "Короткий гайд о том, как писать понятные объявления в лифтах, подъездах, чатах и приложениях."
 canonical: "https://alantsahilov.ru/projects/announcement-guide/"
 socialTitle: "Как писать объявления в лифтах, чтобы потом не объяснять — Алан Цахилов"
 bodyClass: "ids content-page guide-page"
-script: true
 ---
 <main>
     <div class="ids__space XL"></div>
 
-    <nav class="guide-nav desctop-only" aria-label="Содержание гайда">
-        <a class="guide-nav__link" href="#one-message" aria-current="true">Одно объявление<br>&nbsp;—&nbsp;одна
-            мысль</a>
-        <a class="guide-nav__link" href="#headline">Главное в заголовок</a>
-        <a class="guide-nav__link" href="#specifics">Пишите конкретно</a>
-        <a class="guide-nav__link" href="#instructions">Дайте прямые <br> инструкции</a>
-        <a class="guide-nav__link" href="#contacts">Оставьте контакты</a>
-    </nav>
-
-
     <article class="content-wrapper S guide-content">
         <header class="guide-intro">
-            <p class="content-label">Руководство, гайд, статья, просто полезная штука&nbsp;в&nbsp;интернете</p>
-
-            <!-- <h1 class="content-title">Как писать объявления в&nbsp;лифтах, чтобы потом нe&nbsp;объяснять</h1> -->
-            <h1 class="content-title">Как писать объявления&nbsp;так, чтобы&nbsp;все их поняли</h1>
+            {% include "heading.html" %}
 
             <div class="content-copy">
                 <p>Самое важное, что надо знать про объявление: чтобы оно сработало, оно должно читаться за
                     пару секунд. Например, пока едешь в лифте. Чем оно короче и точнее, тем&nbsp;больше шанс,
                     что вас
                     поймут.</p>
-                <p>Чаще всего в объявлениях допускают одни и те же ошибки: смешивают несколько тем, заголовк
-                    используют для ерунды, важную информацию прячут где-нибудь в&nbsp;конце и утяжеляют
-                    канцеляризмами.
-                </p>
+                <nav aria-label="Навигация по разделам">
+                    Навигация по разделам:
+                    <a class="inline-link" href="#one-message">одно&nbsp;объявление&nbsp;—&nbsp;одна&nbsp;мысль</a>,
+                    <a class="inline-link" href="#headline">главное&nbsp;в&nbsp;заголовок</a>,
+                    <a class="inline-link" href="#specifics">пишите&nbsp;конкретно</a>,
+                    <a class="inline-link" href="#instructions">дайте&nbsp;прямые&nbsp;инструкции</a>,
+                    <a class="inline-link" href="#contacts">оставьте&nbsp;контакты</a>.
+                </nav>
             </div>
         </header>
 
@@ -228,7 +220,6 @@ script: true
 
         <section class="guide-section" id="contacts">
             <h2 class="content-subtitle">Оставьте полезные контакты</h2>
-            <div class="ids__space XS"></div>
         </section>
     </article>
 </main>

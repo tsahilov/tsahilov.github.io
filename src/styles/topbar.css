@@ -4,20 +4,27 @@
 
 .home-topbar {
     padding-top: var(--ids__spacer-xs);
+    padding-inline: .35rem;
     display: grid;
-    grid-template-columns: 1fr 37.5%;
+    grid-template-columns: 1fr 40%;
     align-items: center;
-    font-size: var(--font-size-top);
+    font-size: var(--font-size-main);
+    color: var(--portfolio-blue);
 }
 
 .home-topbar a {
     text-decoration: none;
 }
 
+.home-topbar__primary,
 .home-topbar nav {
     display: flex;
-    gap: var(--ids__gap-m);
-    color: var(--ids__link);
+    align-items: center;
+    gap: var(--ids__gap-s);
+}
+
+.home-topbar [aria-current="page"] {
+    color: var(--ids__text);
 }
 
 .home-topbar nav a:last-child {
@@ -35,12 +42,12 @@
 .home-topbar__name {
     display: flex;
     align-items: center;
-    gap: .35rem;
+    gap: var(--ids__gap-m);
     width: fit-content;
 }
 
 .home-topbar__avatar {
-    width: 2rem;
+    width: 2.5rem;
     aspect-ratio: 1;
     object-fit: cover;
     border-radius: 50%;
@@ -53,27 +60,13 @@
 
     .home-topbar {
         padding-top: var(--ids__spacer-s);
+        padding-inline: 0;
         display: flex;
-        flex-direction: column-reverse;
-        align-items: flex-start;
-        gap: var(--ids__spacer-s);
-    }
-
-    .home-topbar nav {
-        gap: .55rem;
-    }
-
-    .home-topbar nav a:last-child {
-        margin-left: .65rem;
-    }
-
-    .home-topbar__name span span,
-    .home-topbar nav a span:last-child {
-        display: block;
+        justify-content: space-between;
     }
 
     .home-topbar__avatar,
-    .home-topbar nav a span:first-child {
+    .home-topbar nav > :not(.home-topbar__contact) {
         display: none;
     }
 }

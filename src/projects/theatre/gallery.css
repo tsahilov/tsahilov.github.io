@@ -1,0 +1,19 @@
+.content-copy em {
+    font-weight: 300;
+}
+
+.theatre-posters img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 768px) {
+    .theatre-posters img:nth-child(odd) {
+        margin-top: 11%;
+    }
+
+    .theatre-posters img:nth-child(2) {
+        margin-top: 22%;
+    }
+}

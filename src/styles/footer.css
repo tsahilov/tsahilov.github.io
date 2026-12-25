@@ -1,0 +1,110 @@
+.ids__wrapper {
+    --footer-inset: calc(var(--topbar-content-inset) + var(--ids__gap-s));
+    --footer-portrait-width: 6rem;
+    --footer-gap: var(--ids__gap-m);
+}
+
+.site-footer {
+    --footer-radius: 1rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--footer-portrait-width);
+    gap: var(--ids__spacer-m) var(--footer-gap);
+    align-items: end;
+}
+
+.site-footer__copy {
+    width: 84%;
+    font-size: var(--font-size-main);
+}
+
+.site-footer__copy p {
+    margin: 0 0 var(--paragraph-gap);
+}
+
+.site-footer nav,
+.site-footer img {
+    border-radius: var(--footer-radius) var(--footer-radius) 0 0;
+}
+
+.site-footer img {
+    grid-area: 1 / 2 / 3;
+    width: 100%;
+    height: auto;
+}
+
+.site-footer nav {
+    display: flex;
+    font-weight: 400;
+    align-items: center;
+    gap: var(--ids__gap-s);
+    padding: .8rem 1.2rem;
+    background: var(--ids__color-gray-800);
+    color: var(--ids__background);
+}
+
+.site-footer__primary {
+    display: flex;
+    gap: var(--ids__gap-s);
+    margin-right: auto;
+}
+
+.site-footer nav a {
+    text-decoration: none;
+}
+
+@media (min-width: 768px) {
+    .site-footer {
+        margin-inline: var(--footer-inset);
+    }
+
+}
+
+.site-footer nav a span:last-child {
+    display: none;
+}
+
+.site-footer .home-topbar__contact {
+    margin-left: var(--ids__gap-l);
+}
+
+.site-footer [aria-disabled] {
+    opacity: .35;
+}
+
+@media (max-width: 767px) {
+    .site-footer {
+        --footer-radius: 1.2rem;
+        grid-template-columns: 1fr 35%;
+        column-gap: 0;
+    }
+
+    .site-footer__copy {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .site-footer img {
+        grid-area: 2 / 2;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+    }
+
+    .site-footer nav,
+    .site-footer__primary {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .site-footer nav {
+        padding: var(--ids__gap-l) var(--ids__gap-m);
+    }
+
+    .site-footer__primary {
+        margin-bottom: var(--ids__gap-l);
+    }
+
+    .site-footer .home-topbar__contact {
+        margin: var(--ids__gap-l) 0 0;
+    }
+}

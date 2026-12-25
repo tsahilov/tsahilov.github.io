@@ -1,0 +1,11 @@
+{% macro concept(key, className="") %}
+    {% set work = concepts[key] %}
+    {% if work.poster %}
+        <video{% if className %} class="{{ className }}"{% endif %} src="{{ work.src }}" poster="{{ work.poster }}"
+            width="{{ work.width }}" height="{{ work.height }}" aria-label="{{ work.alt }}"
+            autoplay muted loop playsinline preload="metadata"></video>
+    {% else %}
+        <img{% if className %} class="{{ className }}"{% endif %} src="{{ work.src }}" alt="{{ work.alt }}"
+            width="{{ work.width }}" height="{{ work.height }}" decoding="async" loading="lazy">
+    {% endif %}
+{% endmacro %}

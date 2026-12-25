@@ -10,399 +10,188 @@ preloadFont: true
 script: true
 ---
 <main>
-
     <div class="ids__space XL"></div>
+    <div class="ids__space L"></div>
 
-    <section class="home-intro" aria-label="Обо мне">
+    <div class="home-intro">
+        <img class="home-intro__avatar mobile-only" src="/images/avatar.png" alt="">
+        <h1>Алан Цахилов — дизайнер <br class="mobile-only">и&nbsp;редактор.</h1>
+        <p>Исправляю коммуникации в&nbsp;интернете <br class="mobile-only">и&nbsp;за&nbsp;его пределами. Запускаю сайты,
+        делаю рекламные кампании, пишу тексты, рисую графику.</p>
+        <nav class="home-intro__links mobile-only" aria-label="Канал и книги">
+            {% include "channel-links.html" %}
+        </nav>
+    </div>
 
-        <img class="home-signature" src="/images/alantsahilovpodpis.svg" alt="Подпись Алана Цахилова"
-            width="266" height="110">
+    <div class="ids__space M"></div>
+    <section aria-labelledby="selected">
+        <h2 class="home-section-title" id="selected">Избранное (8)</h2>
         <div class="ids__space S"></div>
 
-        <div class="home-intro__about">
-            <p>
-                Исправляю коммуникации в интернете и&nbsp;за&nbsp;его&nbsp;пределами. Делаю вещи, о
-                которых&nbsp;
-                никто&nbsp;не&nbsp;просил.&nbsp;Делюсь глупостями у&nbsp;себя&nbsp;в&nbsp;<a
-                    href="https://web.telegram.org/k/?account=2#@nedesigneralan">телеграм-канале</a>.
-            </p>
-            <p>
-                Помогаю предпринимателям&nbsp;запускать сайты.&nbsp;Например: личное портфолио,
-                медиа,&nbsp;лонгрид&nbsp;о&nbsp;бизнесе&nbsp;или продукте. Полезно, когда надо
-                рассказать о&nbsp;себе, продать&nbsp;услуги&nbsp;или&nbsp;товары, помочь кому-то.
-            </p>
+        <div class="projects-featured">
+            <article class="project-card project-card--delovoz project-card--linked mobile-span-6"
+                data-categories="business-sites">
+
+                <a href="/projects/coursework/" class="project-card__media delovoz-preview">
+
+                    <img src="/images/delovoz-preview.webp" alt="Сайт компании-перевозчика Деловоз"
+                        class="project-card__image" draggable="false" width="2400" height="1347"
+                        decoding="async">
+
+                    <p class="project-card__title">Сайт Деловоза</p>
+
+                </a>
+
+            </article>
+
+            <article class="project-card project-card--domrf project-card--linked mobile-span-6"
+                data-categories="commercial">
+
+                <a href="/projects/domrf/" class="project-card__media inline-gallery" data-inline-gallery>
+
+                    <img src="/images/domrf-1.webp" alt="Коммуникации банка ДОМ.РФ — 1" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/domrf-2.webp" alt="Коммуникации банка ДОМ.РФ — 2" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/domrf-3.webp" data-cover alt="Коммуникации банка ДОМ.РФ — 3" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/domrf-4.webp" alt="Коммуникации банка ДОМ.РФ — 4" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/domrf-5.webp" alt="Коммуникации банка ДОМ.РФ — 5" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/domrf-6.webp" alt="Коммуникации банка ДОМ.РФ — 6" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <p class="project-card__title">Коммуникации банка «ДОМ.РФ»</p>
+                </a>
+            </article>
+
+            <article class="project-card project-card--ads project-card--linked mobile-span-6"
+                data-categories="communications posters">
+
+                <a href="/projects/notices/" class="project-card__media inline-gallery" data-inline-gallery>
+                    <img src="/images/ads1.webp" alt="" class="project-card__image" draggable="false" width="616"
+                        height="366" decoding="async" loading="eager">
+                    <img src="/images/ads2.webp" alt="" class="project-card__image" draggable="false" width="616"
+                        height="366" decoding="async" loading="eager">
+                    <img src="/images/ads3.webp" alt="" class="project-card__image" draggable="false" width="616"
+                        height="366" decoding="async" loading="eager">
+
+                    <p class="project-card__title">Перевёрстка объявлений ЖК</p>
+                </a>
+            </article>
+        </div>
+
+        <div class="ids__space M"></div>
+        <div class="projects-secondary">
+            <article class="project-card project-card--linked">
+                <a class="project-card__media" href="/projects/guide/">
+                    <picture class="guide-cover">
+                        <source media="(max-width: 767px)" srcset="/images/guide-mobile.webp" width="424" height="563">
+                        <img class="project-card__image" src="/images/guide-desktop.webp" width="1095" height="263" alt="">
+                    </picture>
+                    <p class="project-card__title">Руководство по написанию эффективных объявлений</p>
+                </a>
+            </article>
+
+            <article class="project-card project-card--tuesday mobile-span-6" data-categories="communications">
+                <a class="tuesday-cover" href="https://covtorking.ru/">
+                    <span class="tuesday-cover__badge">Новое</span>
+                    <h3 class="tuesday-cover__title">Вторник в Сбере</h3>
+                    <p>Микромедиа-блог с&nbsp;историями локального комьюнити творческих ребят в&nbsp;зелёном&nbsp;финтехе</p>
+                    <p>Пока собираем истории</p>
+                </a>
+            </article>
+        </div>
+
+        <div class="ids__space L"></div>
+        <div class="projects-final">
+            <article class="project-card project-card--yandex project-card--linked mobile-span-6"
+                data-categories="commercial">
+
+                <a href="/projects/yandex/" class="project-card__media inline-gallery" data-inline-gallery>
+
+                    <img src="/images/yan-1.webp" alt="Коммуникации Яндекса — 1" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-2.webp" alt="Коммуникации Яндекса — 2" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-3.webp" alt="Коммуникации Яндекса — 3" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-4.webp" alt="Коммуникации Яндекса — 4" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-5.webp" alt="Коммуникации Яндекса — 5" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-6.webp" alt="Коммуникации Яндекса — 6" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-7.webp" alt="Коммуникации Яндекса — 7" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-8.webp" alt="Коммуникации Яндекса — 8" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-9.webp" alt="Коммуникации Яндекса — 9" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-10.webp" alt="Коммуникации Яндекса — 10" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-11.webp" alt="Коммуникации Яндекса — 11" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-12.webp" alt="Коммуникации Яндекса — 12" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <img src="/images/yan-13.webp" data-cover alt="Коммуникации Яндекса — 13" class="project-card__image"
+                        draggable="false" decoding="async" loading="lazy">
+
+                    <p class="project-card__title">Рекламные кампании Яндекса</p>
+                </a>
+            </article>
+
+            <article class="project-card project-card--linked">
+                <a class="project-card__media" href="/projects/theatre/">
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="/images/afisha-mobile.webp" width="543" height="831">
+                        <img class="project-card__image" src="/images/afisha-desktop.webp" width="894" height="484" alt="">
+                    </picture>
+                    <p class="project-card__title">Театральные афиши</p>
+                </a>
+            </article>
+
+            <div class="shelf-preview">
+                <img class="project-card__image" src="/images/polka.webp" alt="Книжная полка" width="468" height="341">
+                <p class="project-card__title">скоро скоро скоро скоро</p>
+            </div>
         </div>
     </section>
 
-    <hr class="home-divider">
-    <h2 class="projects-title">Когда будет много работ, напишу что-то типа: <em>«сделал 42 работы»</em></h2>
-    <div class="ids__space M"></div>
-
-    <section class="projects-gallery" aria-label="Галерея проектов">
-
-        <article class="project-card project-card--tuesday mobile-span-6" data-categories="communications">
-            <a class="tuesday-cover" href="https://covtorking.ru/">
-                <span class="tuesday-cover__badge">Новое</span>
-                <h3 class="tuesday-cover__title">Вторник в Сбере</h3>
-                <p>Микромедиа-блог с&nbsp;историями локального комьюнити творческих ребят в&nbsp;зелёном&nbsp;финтехе</p>
-                <p>Пока собираем истории</p>
-            </a>
-        </article>
-
-        <article class="project-card project-card--domrf project-card--linked mobile-span-6"
-            data-categories="commercial">
-
-            <a href="/projects/domrf/" class="project-card__media inline-gallery" data-inline-gallery>
-
-                <img src="/images/domrf-1.webp" alt="Коммуникации банка ДОМ.РФ — 1" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/domrf-2.webp" alt="Коммуникации банка ДОМ.РФ — 2" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/domrf-3.webp" alt="Коммуникации банка ДОМ.РФ — 3" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/domrf-4.webp" alt="Коммуникации банка ДОМ.РФ — 4" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/domrf-5.webp" alt="Коммуникации банка ДОМ.РФ — 5" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/domrf-6.webp" alt="Коммуникации банка ДОМ.РФ — 6" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Коммуникации банка «ДОМ.РФ»</span>
-                </p>
-            </a>
-        </article>
-
-
-        <article class="project-card project-card--ads project-card--linked mobile-span-6"
-            data-categories="communications posters">
-
-            <a href="/projects/notices/" class="project-card__media inline-gallery" data-inline-gallery>
-                <img src="/images/ads-01.webp" alt="" class="project-card__image" draggable="false" width="2000"
-                    height="1206" decoding="async" loading="eager">
-                <img src="/images/ads-02.webp" alt="" class="project-card__image" draggable="false" width="2000"
-                    height="1206" decoding="async" loading="eager">
-                <img src="/images/ads-03.webp" alt="" class="project-card__image" draggable="false" width="2000"
-                    height="1206" decoding="async" loading="eager">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Объявления «Управление Ком&shy;фортом» </span><span
-                        class="project-card__separator">|</span><span
-                        class="project-card__description">Пе&shy;ревёрстка объявлений для ЖК в Питере</span>
-                </p>
-            </a>
-        </article>
-
-
-
-        <article class="project-card project-card--yandex project-card--linked mobile-span-6"
-            data-categories="commercial">
-
-            <a href="/projects/yandex/" class="project-card__media inline-gallery" data-inline-gallery>
-
-                <img src="/images/yan-1.webp" alt="Коммуникации Яндекса — 1" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-2.webp" alt="Коммуникации Яндекса — 2" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-3.webp" alt="Коммуникации Яндекса — 3" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-4.webp" alt="Коммуникации Яндекса — 4" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-5.webp" alt="Коммуникации Яндекса — 5" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-6.webp" alt="Коммуникации Яндекса — 6" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-7.webp" alt="Коммуникации Яндекса — 7" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-8.webp" alt="Коммуникации Яндекса — 8" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-9.webp" alt="Коммуникации Яндекса — 9" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-10.webp" alt="Коммуникации Яндекса — 10" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-11.webp" alt="Коммуникации Яндекса — 11" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-12.webp" alt="Коммуникации Яндекса — 12" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/yan-13.webp" alt="Коммуникации Яндекса — 13" class="project-card__image"
-                    draggable="false" decoding="async" loading="lazy">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Рекламные кампании Яндекса</span>
-                </p>
-            </a>
-        </article>
-
-
-
-        <article class="project-card project-card--navtable project-card--linked mobile-span-6"
-            data-categories="own-products">
-
-            <a href="/projects/sign/" class="project-card__media inline-gallery longread-inline-gallery"
-                data-inline-gallery>
-
-                <img src="/images/nav-table.webp" alt="" class="project-card__image solo-image"  draggable="false"
-                    width="1094" height="472" decoding="async" loading="eager">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Табличка навигации &nbsp;</span><span
-                        class="project-card__separator">|</span><span class="project-card__description">В
-                        пе&shy;реходе Петербурга, сделал её полезной</span>
-                </p>
-            </a>
-        </article>
-
-        <article class="project-card project-card--rouk project-card--linked mobile-span-6"
-            data-categories="own-products">
-
-            <a href="/projects/rouk/" class="project-card__media">
-                <img src="/images/rouk-preview.webp" alt="Мультфильм ROUK" class="project-card__image solo-image"
-                    loading="lazy">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Мультфильм «ROUK»</span><span
-                        class="project-card__separator">|</span><span
-                        class="project-card__description">Покадровая анимация от руки и шизанутый
-                        сценарий</span>
-                </p>
-            </a>
-        </article>
-
-        <!-- <article class="project-card project-card--deadline mobile-span-6 project-card--linked"
-            data-categories="own-products">
-
-            <a href="/projects/deadline/" class="project-card__media">
-                <div class="deadline-preview"></div>
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Игра «Спастись до Дедлайна»</span><span
-                        class="project-card__separator">|</span><span class="project-card__description">Написал
-                        сценарий, сгенерил 42 картинки и сделал рабочий сайт</span>
-                </p>
-            </a>
-        </article> -->
-
-
-        <article class="project-card project-card--calculator project-card--linked mobile-span-6"
-            data-categories="own-products">
-
-            <a href="/projects/savings/" class="project-card__media inline-gallery calculator-inline-gallery"
-                data-inline-gallery>
-                <img src="/images/раскадровка.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" decoding="async" loading="lazy">
-
-                <img src="/images/раскадровка-2.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-                <img src="/images/раскадровка-3.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-                <img src="/images/раскадровка-4.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-                <img src="/images/раскадровка-5.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-                <img src="/images/раскадровка-6.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-                <img src="/images/раскадровка-7.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-                <img src="/images/раскадровка-8.webp" alt="Калькулятор финансовой грамотности"
-                    class="project-card__image" draggable="false" width="2400" height="1262" decoding="async"
-                    loading="lazy">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Калькулятор накоплений&nbsp;</span><span
-                        class="project-card__separator">|</span><span class="project-card__description">Считает,
-                        сколько можно заработать, если вкладывать или откладывать</span>
-                </p>
-            </a>
-        </article>
-
-        <article class="project-card project-card--guide project-card--linked mobile-span-6"
-            data-categories="communications">
-
-            <a href="/projects/guide/" class="project-card__media inline-gallery guide-inline-gallery"
-                data-inline-gallery aria-label="Объявления в лифтах без разъяснений">
-                <img src="/images/guide-1.webp" alt="" class="project-card__image" draggable="false"
-                    width="2036" height="636" decoding="async" loading="eager">
-                <img src="/images/guide-2.webp" alt="" class="project-card__image" draggable="false"
-                    width="2036" height="600" decoding="async" loading="eager">
-                <img src="/images/guide-3.webp" alt="" class="project-card__image" draggable="false"
-                    width="2036" height="600" decoding="async" loading="eager">
-
-                <p class="project-card__title">
-                    <span class="project-card__name">Как писать полезные объявления &nbsp;</span><span
-                        class="project-card__separator">|</span><span
-                        class="project-card__description">Руко&shy;водство, гайд, набор правил</span>
-                </p>
-            </a>
-        </article>
-
-
-        <!-- Группа проектов с таблицей -->
-
-        <div class="projects-showcase">
-
-            <!-- Таблица -->
-
-            <section class="more-projects">
-
-                <h2 class="more-projects__title">
-                    Ещё какие-то штуки, в которых я принимал участие, но они
-                    либо закрылись, либо&nbsp;про&shy;ебались, либо просто слишком устарели.
-                </h2>
-
-                <table class="more-projects__table">
-                    <tbody>
-                        <tr>
-                            <td>
-                                Дизайн и запуск сайта для битуби бизнеса в&nbsp;Северной&nbsp;Осетии.
-                                У&nbsp;ребят свой транспортный хаб и железная дорога.
-                                Они хранят, погружают, разгружают и&nbsp;перегружают товары.
-                            </td>
-                            <td class="more-projects__year">2025</td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                Дизайн приложения для бутика одежды в&nbsp;Дагестане.
-                                Работа в&nbsp;команде! Переломный проект в карьере: понял, как точно не надо
-                                вести&nbsp;проекты.
-                            </td>
-                            <td class="more-projects__year">2025</td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                Дизайн, вёрстка и печать меню для лаунжа во&nbsp;Владикавказе.
-                                За&nbsp;полтора года несколько раз поменяли&nbsp;концепцию. А точнее я сам менял
-                                концепцию, потому что был и дизайнер и&nbsp;управляющий и сам себе арт-директор!
-                                О
-                                как!
-                            </td>
-                            <td class="more-projects__year">2023 — 2024</td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                Логотип для гостиницы на горнолыжном курорте в&nbsp;Северной&nbsp;Осетии.
-                                Приняли, чтобы делать ребрендинг, потом&nbsp;свернули проект.
-                                Потом купили логотип у других ребят и&nbsp;снова свернули проект.
-                            </td>
-                            <td class="more-projects__year">&plusmn;2023</td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                Логотип для спешелти-кофейни во&nbsp;Владикавказе. Пришёл в проект на этапе
-                                ребрендинга и
-                                пытался протащить супер смелый концепт. Не смог, потому&nbsp;что ребята довольно
-                                консервативные.
-                            </td>
-                            <td class="more-projects__year">&plusmn;2022</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-            </section>
-
-
-            <!-- Курсовая в Бюро Горбунова -->
-
-            <div class="projects-showcase__side">
-                <article class="project-card project-card--delovoz project-card--linked mobile-span-6"
-                    data-categories="business-sites">
-
-                    <a href="/projects/coursework/" class="project-card__media delovoz-preview">
-
-                        <img src="/images/delovoz-preview.webp" alt="Сайт компании-перевозчика Деловоз"
-                            class="project-card__image" draggable="false" width="2400" height="1347"
-                            decoding="async">
-
-                        <p class="project-card__title">
-                            <span class="project-card__name">Курсовая в Бюро Горбунова &nbsp;</span><span
-                                class="project-card__separator">|</span><span
-                                class="project-card__description">Сайт
-                                компании, которая перевозит вещи при переездах по России</span>
-                        </p>
-
-                    </a>
-
-                </article>
-
-
-                <!-- Учебные и графоманские проекты -->
-
-                <article class="project-card project-card--concept project-card--linked mobile-span-6"
-                    data-categories="own-products">
-
-                    <a href="/projects/concepts/"
-                        class="project-card__media inline-gallery concept-inline-gallery" data-inline-gallery
-                        aria-label="Тут все бесполезные штуки">
-
-                        <img src="/images/CONCEPT-1.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-2.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-3.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-4.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-5.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-6.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-7.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-8.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-9.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <img src="/images/CONCEPT-10.webp" alt="" class="project-card__image" draggable="false"
-                            width="1136" height="510" decoding="async" loading="eager">
-
-                        <p class="project-card__title">
-                            <span class="project-card__name">Учебные и графоманские проекты&nbsp;</span><span
-                                class="project-card__separator">|</span><span
-                                class="project-card__description">Просто рисунки интерфейсов и графики</span>
-                        </p>
-
-                    </a>
-
-                </article>
-            </div>
-
+    <div class="ids__space XL"></div>
+    <section aria-labelledby="without-context">
+        <h2 class="home-section-title" id="without-context">Работы без контекста (много)</h2>
+        <div class="ids__space S"></div>
+        {% from "concept.html" import concept with context %}
+        <div class="home-concepts">
+            {% for key, work in concepts %}
+                {% if not work.hideOnHome %}
+                {{ concept(key, "ids__rounded concept-bordered" if work.bordered else "ids__rounded") }}
+                {% endif %}
+            {% endfor %}
         </div>
-
-
+        {% if showOtherProjects %}
+        <div class="projects-gallery">
+            {% include "other-projects.html" %}
+        </div>
+        {% endif %}
     </section>
 </main>
