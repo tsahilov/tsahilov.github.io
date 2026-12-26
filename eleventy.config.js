@@ -1,5 +1,5 @@
 module.exports = function (config) {
-  config.addGlobalData("siteUpdated", require("./site-updated.js"));
+  config.addNunjucksAsyncShortcode("responsive", require("./responsive-images"));
   config.addWatchTarget("src/styles");
   config.amendLibrary("njk", (environment) => {
     config.on("eleventy.before", () => environment.invalidateCache());

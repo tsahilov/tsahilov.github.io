@@ -4,7 +4,6 @@ title: "Рекламные кампании для трёх продуктов �
 heading: "Рекламные кампании для разных продуктов&nbsp;Яндекса"
 headingNote: "Яндекс Путешествия, Маркет и Сплит"
 description: "Рекламные кампании для трёх продуктов Яндекса"
-canonical: "https://alantsahilov.ru/projects/yandex/"
 socialTitle: "Рекламные кампании для трёх продуктов Яндекса — Алан Цахилов"
 socialType: "website"
 bodyClass: "ids content-page"
@@ -15,13 +14,13 @@ gallery: "/projects/yandex/gallery.css"
     <div class="ids__space XL"></div>
     <div class="ids__space M"></div>
 
-    <header class="content-wrapper S">
+    <header>
         {% include "heading.html" %}
     </header>
 
-    <section class="content-wrapper S">
+    <section>
         <div class="content-copy">
-            <p>Дизайнил макеты для наружней рекламы Яндекс Путешствий и диджитал-материалы для Яндекс Маркета и
+            <p>Дизайнил макеты для наружной рекламы Яндекс Путешествий и диджитал-материалы для Яндекс Маркета и
                 Сплита. Делал ресайзы на разные форматы и генерировал всякие ТРИДЭ штучки.
             </p>
         </div>
@@ -31,36 +30,43 @@ gallery: "/projects/yandex/gallery.css"
         <div class="ids__space S"></div>
         <div class="content-gallery yandex-gallery">
             <div class="content-gallery yandex-gallery__pair yandex-gallery__pair--travel-creative">
-                <img class="content-image" src="/yandex-images/yandex-10.webp" width="2400" height="1350"
+                <img class="content-image" src="/yandex-images/yandex-10.webp"
+                {% responsive "/yandex-images/yandex-10.webp", "77vw" %} width="2400" height="1350"
                     alt="Баннер Яндекс Путешествий с дверной ручкой и ключами" decoding="async">
-                <img class="content-image" src="/yandex-images/yandex-20.webp" width="759" height="1350"
+                <img class="content-image" src="/yandex-images/yandex-20.webp"
+                {% responsive "/yandex-images/yandex-20.webp", "26vw" %} width="759" height="1350"
                     alt="Связка ключей с брелоками на джинсах" decoding="async">
             </div>
 
-            <img class="content-image" src="/yandex-images/yandex-30.webp" width="3240" height="3140"
+            <img class="content-image" src="/yandex-images/yandex-30.webp"
+                {% responsive "/yandex-images/yandex-30.webp", "auto, 100vw" %} width="3240" height="3140"
                 alt="Кампания «Откройте дверь выгод» на городском билборде" loading="lazy" decoding="async">
 
             <div class="content-gallery yandex-gallery__pair yandex-gallery__pair--travel-outdoor">
-                <img class="content-image" src="/yandex-images/yandex-40.webp" width="1628" height="2034"
+                <img class="content-image" src="/yandex-images/yandex-40.webp"
+                {% responsive "/yandex-images/yandex-40.webp", "auto, 53vw" %} width="1628" height="2034"
                     alt="Дверная ручка с ключами на фиолетовом фоне" loading="lazy" decoding="async">
-                <img class="content-image" src="/yandex-images/yandex-50.webp" width="1526" height="2034"
+                <img class="content-image" src="/yandex-images/yandex-50.webp"
+                {% responsive "/yandex-images/yandex-50.webp", "auto, 53vw" %} width="1526" height="2034"
                     alt="Вертикальный постер Яндекс Путешествий на вечерней улице" loading="lazy"
                     decoding="async">
             </div>
 
-            <img class="content-image" src="/yandex-images/yandex-60.webp" width="3212" height="1805"
+            <img class="content-image" src="/yandex-images/yandex-60.webp"
+                {% responsive "/yandex-images/yandex-60.webp", "auto, 100vw" %} width="3212" height="1805"
                 alt="Вертикальный макет кампании на жёлтом фоне" loading="lazy" decoding="async">
         </div>
     </section>
 
     <div class="ids__space L"></div>
 
-    <section class="content-wrapper S">
+    <section>
         <h2 class="content-subtitle">Рекламные промо для Яндекс Маркета на акцию «Чёрная Пятница»</h2>
 
         <div class="ids__space S"></div>
         <div class="content-gallery yandex-gallery">
-            <img class="content-image" src="/yandex-images/yandex-market-10.webp" width="1704" height="852"
+            <img class="content-image" src="/yandex-images/yandex-market-10.webp"
+                {% responsive "/yandex-images/yandex-market-10.webp", "auto, 100vw" %} width="1704" height="852"
                 alt="Широкий баннер «Чёрная Пятница» со скидками до 80%" loading="lazy" decoding="async">
             <img class="content-image" src="/yandex-images/yandex-market-20.webp" width="1704" height="211"
                 alt="Горизонтальная промополоса «Чёрная Пятница»" loading="lazy" decoding="async">
@@ -76,13 +82,14 @@ gallery: "/projects/yandex/gallery.css"
 
     <div class="ids__space L"></div>
 
-    <section class="content-wrapper S">
+    <section>
         <h2 class="content-subtitle">Промо рекламной кампании карты Супер Сплит и товаров Яндекс Маркета
         </h2>
         <div class="ids__space S"></div>
 
         <div class="content-gallery yandex-gallery">
-            <img class="content-image" src="/yandex-images/yandex-split-10.webp" width="1704" height="864"
+            <img class="content-image" src="/yandex-images/yandex-split-10.webp"
+                {% responsive "/yandex-images/yandex-split-10.webp", "auto, 100vw" %} width="1704" height="864"
                 alt="Промо карты Супер Сплит с розовыми наушниками" loading="lazy" decoding="async">
 
             <div class="content-gallery yandex-gallery__pair yandex-gallery__pair--split">

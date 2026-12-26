@@ -1,11 +1,12 @@
-{% macro concept(key, className="") %}
-    {% set work = concepts[key] %}
-    {% if work.poster %}
-        <video{% if className %} class="{{ className }}"{% endif %} src="{{ work.src }}" poster="{{ work.poster }}"
-            width="{{ work.width }}" height="{{ work.height }}" aria-label="{{ work.alt }}"
-            autoplay muted loop playsinline preload="metadata"></video>
-    {% else %}
-        <img{% if className %} class="{{ className }}"{% endif %} src="{{ work.src }}" alt="{{ work.alt }}"
-            width="{{ work.width }}" height="{{ work.height }}" decoding="async" loading="lazy">
-    {% endif %}
-{% endmacro %}
+{% if work.poster %}
+    <video class="ids__rounded{% if work.bordered %} concept-bordered{% endif %}" data-src="{{ work.src }}" poster="{{ work.poster }}"
+        {% if work.compact %}data-compact="{{ work.compact }}" data-medium="{{ work.medium }}"{% endif %}
+        style="aspect-ratio: {{ work.width }} / {{ work.height }}"
+        width="{{ work.width }}" height="{{ work.height }}" aria-label="{{ work.alt }}"
+        muted loop playsinline preload="none"></video>
+{% else %}
+    <img class="ids__rounded{% if work.bordered %} concept-bordered{% endif %}" src="{{ work.src }}"
+        style="aspect-ratio: {{ work.width }} / {{ work.height }}"
+        {% responsive work.src, "auto, (max-width: 767px) 50vw, 33vw" %} alt="{{ work.alt }}"
+        width="{{ work.width }}" height="{{ work.height }}" decoding="async" loading="lazy">
+{% endif %}

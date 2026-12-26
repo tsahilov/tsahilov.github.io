@@ -2,7 +2,6 @@
 layout: "layout.html"
 title: "Алан Цахилов — дизайнер и редактор"
 description: "Помогаю запускать сайты и выстраивать коммуникацию: исследую, пишу, проектирую и верстаю."
-canonical: "https://alantsahilov.ru/"
 socialTitle: "Алан Цахилов — дизайнер и редактор"
 bodyClass: "ids home-page"
 home: true
@@ -29,12 +28,12 @@ script: true
         <div class="ids__space S"></div>
 
         <div class="projects-featured">
-            <article class="project-card project-card--delovoz project-card--linked mobile-span-6"
-                data-categories="business-sites">
+            <article class="project-card project-card--linked">
 
-                <a href="/projects/coursework/" class="project-card__media delovoz-preview">
+                <a href="/projects/coursework/" class="project-card__media">
 
-                    <img src="/images/delovoz-preview.webp" alt="Сайт компании-перевозчика Деловоз"
+                    <img src="/images/delovoz-preview.webp" fetchpriority="high"
+                        {% responsive "/images/delovoz-preview.webp", "(max-width: 767px) 100vw, 36vw" %} alt="Сайт компании-перевозчика Деловоз"
                         class="project-card__image" draggable="false" width="2400" height="1347"
                         decoding="async">
 
@@ -44,8 +43,7 @@ script: true
 
             </article>
 
-            <article class="project-card project-card--domrf project-card--linked mobile-span-6"
-                data-categories="commercial">
+            <article class="project-card project-card--domrf project-card--linked">
 
                 <a href="/projects/domrf/" class="project-card__media inline-gallery" data-inline-gallery>
 
@@ -56,7 +54,7 @@ script: true
                         draggable="false" decoding="async" loading="lazy">
 
                     <img src="/images/domrf-3.webp" data-cover alt="Коммуникации банка ДОМ.РФ — 3" class="project-card__image"
-                        draggable="false" decoding="async" loading="lazy">
+                        draggable="false" decoding="async" loading="eager" fetchpriority="high">
 
                     <img src="/images/domrf-4.webp" alt="Коммуникации банка ДОМ.РФ — 4" class="project-card__image"
                         draggable="false" decoding="async" loading="lazy">
@@ -71,11 +69,10 @@ script: true
                 </a>
             </article>
 
-            <article class="project-card project-card--ads project-card--linked mobile-span-6"
-                data-categories="communications posters">
+            <article class="project-card project-card--ads project-card--linked">
 
                 <a href="/projects/notices/" class="project-card__media inline-gallery" data-inline-gallery>
-                    <img src="/images/ads1.webp" alt="" class="project-card__image" draggable="false" width="616"
+                    <img src="/images/ads1.webp" fetchpriority="high" alt="" class="project-card__image" draggable="false" width="616"
                         height="366" decoding="async" loading="eager">
                     <img src="/images/ads2.webp" alt="" class="project-card__image" draggable="false" width="616"
                         height="366" decoding="async" loading="eager">
@@ -99,11 +96,11 @@ script: true
                 </a>
             </article>
 
-            <article class="project-card project-card--tuesday mobile-span-6" data-categories="communications">
+            <article class="project-card">
                 <a class="tuesday-cover" href="https://covtorking.ru/">
                     <span class="tuesday-cover__badge">Новое</span>
                     <h3 class="tuesday-cover__title">Вторник в Сбере</h3>
-                    <p>Микромедиа-блог с&nbsp;историями локального комьюнити творческих ребят в&nbsp;зелёном&nbsp;финтехе</p>
+                    <p>Микромедиаблог с&nbsp;историями локального комьюнити творческих ребят в&nbsp;зелёном&nbsp;финтехе</p>
                     <p>Пока собираем истории</p>
                 </a>
             </article>
@@ -111,8 +108,7 @@ script: true
 
         <div class="ids__space L"></div>
         <div class="projects-final">
-            <article class="project-card project-card--yandex project-card--linked mobile-span-6"
-                data-categories="commercial">
+            <article class="project-card project-card--yandex project-card--linked">
 
                 <a href="/projects/yandex/" class="project-card__media inline-gallery" data-inline-gallery>
 
@@ -180,18 +176,10 @@ script: true
     <section aria-labelledby="without-context">
         <h2 class="home-section-title" id="without-context">Работы без контекста (много)</h2>
         <div class="ids__space S"></div>
-        {% from "concept.html" import concept with context %}
         <div class="home-concepts">
-            {% for key, work in concepts %}
-                {% if not work.hideOnHome %}
-                {{ concept(key, "ids__rounded concept-bordered" if work.bordered else "ids__rounded") }}
-                {% endif %}
-            {% endfor %}
+            {% asyncEach key, work in concepts %}
+                {% include "concept.html" %}
+            {% endeach %}
         </div>
-        {% if showOtherProjects %}
-        <div class="projects-gallery">
-            {% include "other-projects.html" %}
-        </div>
-        {% endif %}
     </section>
 </main>

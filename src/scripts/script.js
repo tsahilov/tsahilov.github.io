@@ -1,31 +1,47 @@
-const filterButtons = document.querySelectorAll('.portfolio-filter__button');
-const projectCards = document.querySelectorAll('.project-card');
-const galleries = document.querySelectorAll('[data-inline-gallery]');
+const videos = document.querySelectorAll('.home-concepts video[data-src]');
 
-let activeFilter = null;
+function prepareVideo(video) {
+    if (video.hasAttribute('src')) return;
+    const pixels = video.clientWidth * window.devicePixelRatio;
+    const { compact, medium, src } = video.dataset;
+    video.preload = 'auto';
+    if (compact && pixels <= 640) video.src = compact;
+    else if (medium && pixels <= 960) video.src = medium;
+    else video.src = src;
+}
 
-function applyFilter(filter) {
-    projectCards.forEach((card) => {
-        const categories = (card.dataset.categories || '').split(/\s+/).filter(Boolean);
-        const shouldShow = !filter || categories.includes(filter);
-        card.classList.toggle('is-hidden', !shouldShow);
+if (videos.length && 'IntersectionObserver' in window) {
+    const nearby = new IntersectionObserver(entries => {
+        for (const { target, isIntersecting } of entries) {
+            if (!isIntersecting) continue;
+            prepareVideo(target);
+            nearby.unobserve(target);
+        }
+    }, { rootMargin: '400px 0px' });
+
+    const visible = new IntersectionObserver(entries => {
+        for (const { target, isIntersecting } of entries) {
+            if (isIntersecting) {
+                prepareVideo(target);
+                target.play().catch(() => {}); // Keep the poster if autoplay is blocked.
+            } else {
+                target.pause();
+            }
+        }
+    });
+
+    videos.forEach(video => {
+        nearby.observe(video);
+        visible.observe(video);
+    });
+} else {
+    videos.forEach(video => {
+        video.autoplay = true;
+        prepareVideo(video);
     });
 }
 
-filterButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-        const filter = button.dataset.filter;
-        const isSameFilter = activeFilter === filter;
-
-        activeFilter = isSameFilter ? null : filter;
-
-        filterButtons.forEach((item) => {
-            item.setAttribute('aria-pressed', String(item.dataset.filter === activeFilter));
-        });
-
-        applyFilter(activeFilter);
-    });
-});
+const galleries = document.querySelectorAll('[data-inline-gallery]');
 
 galleries.forEach((gallery) => {
     const images = Array.from(gallery.querySelectorAll(':scope > img'));

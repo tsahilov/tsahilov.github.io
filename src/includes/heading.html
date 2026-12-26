@@ -1,11 +1,5 @@
 <div class="page-heading">
     <h1 class="content-title">{{ heading | safe }}</h1>
     <hr class="page-heading__divider">
-    <p class="page-heading__note">
-        {% if home and not headingNote %}
-        Обновлял сайт <time datetime="{{ siteUpdated.iso }}">{{ siteUpdated.label }}</time>
-        {% else %}
-        {{ headingNote | safe }}
-        {% endif %}
-    </p>
+    <p class="page-heading__note">{{ headingNote | safe }}</p>
 </div>

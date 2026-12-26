@@ -27,6 +27,8 @@
   "hs-82-collab": {
     "bordered": true,
     "src": "/videos/concept/hs-82-collab.mp4",
+    "compact": "/videos/concept/hs-82-collab-640.mp4",
+    "medium": "/videos/concept/hs-82-collab-960.mp4",
     "width": 1434,
     "height": 884,
     "alt": "Коллаборации HS82, анимированная графика",
@@ -46,6 +48,8 @@
   },
   "pragmatica-salary": {
     "src": "/videos/concept/pragmatica-salary.mp4",
+    "compact": "/videos/concept/pragmatica-salary-640.mp4",
+    "medium": "/videos/concept/pragmatica-salary-960.mp4",
     "width": 1080,
     "height": 1080,
     "alt": "Прагматика: зарплата-вычислятор",
@@ -53,6 +57,8 @@
   },
   "pragmatica-grade": {
     "src": "/videos/concept/pragmatica-grade.mp4",
+    "compact": "/videos/concept/pragmatica-grade-640.mp4",
+    "medium": "/videos/concept/pragmatica-grade-960.mp4",
     "width": 1080,
     "height": 1080,
     "alt": "Прагматика: грейд-детектор",
@@ -60,6 +66,8 @@
   },
   "pragmatica-matrix": {
     "src": "/videos/concept/pragmatica-matrix.mp4",
+    "compact": "/videos/concept/pragmatica-matrix-640.mp4",
+    "medium": "/videos/concept/pragmatica-matrix-960.mp4",
     "width": 1080,
     "height": 1080,
     "alt": "Прагматика: симулятор продуктового дизайнера",
@@ -98,13 +106,6 @@
     "width": 682,
     "height": 1213,
     "alt": "Концепт визуальной системы Poison Drop"
-  },
-  "vkusvill-2": {
-    "hideOnHome": true,
-    "src": "/images/concept/vkusvill-2.webp",
-    "width": 510,
-    "height": 850,
-    "alt": "Концепт рекламы ВкусВилла с овощами"
   },
   "vkusvill-3": {
     "src": "/images/concept/vkusvill-3.webp",

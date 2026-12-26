@@ -4,7 +4,6 @@ title: "Обновление стиля маркетинговых коммун�
 heading: "Обновление стиля маркетинговых<br>коммуникаций банка ДОМ.РФ"
 headingNote: "Сделано за 3 дня в 26 году"
 description: "Обновление стиля маркетинговых коммуникаций банка ДОМ.РФ"
-canonical: "https://alantsahilov.ru/projects/domrf/"
 socialTitle: "Обновление стиля маркетинговых коммуникаций банка ДОМ.РФ — Алан Цахилов"
 socialType: "website"
 bodyClass: "ids content-page"
@@ -15,7 +14,7 @@ gallery: "/projects/domrf/gallery.css"
     <div class="ids__space XL"></div>
     <div class="ids__space M"></div>
 
-    <header class="content-wrapper S">
+    <header>
         {% include "heading.html" %}
         <div class="content-copy">
             <p>Привёл кейвижуалы и 3D-иконки банка ДОМ.РФ к единому стилю. Подготовил референсы для генерации
@@ -25,8 +24,8 @@ gallery: "/projects/domrf/gallery.css"
 
     <div class="ids__space M"></div>
 
-    <section class="content-wrapper S" aria-label="3D-иконки">
-        <div class="content-gallery content-gallery--four domrf-icon-gallery">
+    <section aria-label="3D-иконки">
+        <div class="content-gallery content-gallery--four">
             <img class="content-image" src="/domrf-images/dom-170.webp" width="438" height="311"
                 alt="Зелёный календарь" loading="lazy" decoding="async">
             <img class="content-image" src="/domrf-images/dom-180.webp" width="437" height="311"
@@ -40,14 +39,14 @@ gallery: "/projects/domrf/gallery.css"
 
     <div class="ids__space M"></div>
 
-
-    <div class="content-wrapper S">
-        <img class="content-image" src="/domrf-images/dom-160.webp" width="1899" height="916"
+    <div>
+        <img class="content-image" src="/domrf-images/dom-160.webp"
+                {% responsive "/domrf-images/dom-160.webp", "auto, 100vw" %} width="1899" height="916"
             alt="Рекламный баннер вклада ДОМ.РФ со ставкой 22%" loading="lazy" decoding="async">
     </div>
     <div class="ids__space M"></div>
 
-    <section class="content-wrapper S domrf-posts" aria-label="Посты для социальных сетей">
+    <section class="domrf-posts" aria-label="Посты для социальных сетей">
         <div class="content-gallery domrf-post-grid">
             <img class="content-image" src="/domrf-images/dom-10.webp" width="256" height="256"
                 alt="Новости финансового рынка с металлической планетой" style="grid-area: planet"
@@ -75,7 +74,7 @@ gallery: "/projects/domrf/gallery.css"
             <img class="content-image" src="/domrf-images/dom-100.webp" width="256" height="256"
                 alt="Пост о начислении процентов по вкладам с часами" style="grid-area: clock" decoding="async">
 
-            <img class="content-image" src="/domrf-images/dom-110.webp" width="256" height="256" alt=""
+            <img class="content-image" src="/domrf-images/dom-40.webp" width="256" height="256" alt=""
                 style="grid-area: swatch-b" decoding="async">
             <img class="content-image" src="/domrf-images/dom-120.webp" width="256" height="256"
                 alt="Пост о втором месте в рейтинге работодателей с короной" style="grid-area: crown"
@@ -90,11 +89,11 @@ gallery: "/projects/domrf/gallery.css"
         </div>
     </section>
 
-
     <div class="ids__space M"></div>
 
-    <div class="content-wrapper S">
-        <img class="content-image" src="/domrf-images/dom-210.webp" width="1899" height="1285"
+    <div>
+        <img class="content-image" src="/domrf-images/dom-210.webp"
+                {% responsive "/domrf-images/dom-210.webp", "auto, 100vw" %} width="1899" height="1285"
             alt="Реклама вклада ДОМ.РФ на Авито и Яндекс Маркете" loading="lazy" decoding="async">
     </div>
 </main>
